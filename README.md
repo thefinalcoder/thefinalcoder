@@ -1,7 +1,8 @@
 # Eli Mishriki
 
-Senior at SDSU.  
-I play CCDC and NCL.  
+System Engineer @ LPL Financial
+SDSU Alumni
+I played CCDC and NCL.  
 I code sometimes.  
 Interned @ LPL Financial
 SWE @ VLI-EV
