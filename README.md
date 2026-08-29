@@ -5,4 +5,5 @@ SDSU Alumni
 I played CCDC and NCL.  
 I code sometimes.  
 Interned @ LPL Financial
-SWE @ VLI-EV
+
+System Engineer @ VLI-EV
