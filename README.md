@@ -1,7 +1,7 @@
-# Eli Mishriki | Systems Engineering
+# Eli Mishriki
 
-I’m a systems engineer at LPL Financial, where I work on data center migrations across compute, networking, and security. I build automation that makes infrastructure design and deployment easier to repeat.
+Systems Engineer at LPL Financial. I work on data center migrations across compute, networking, and security, and build automation for infrastructure design and deployment.
 
-I studied computer science at San Diego State, led the SDSU Cyber Defense Team, and competed in CCDC and NCL.
+B.S. in Computer Science from San Diego State University. Former SDSU Cyber Defense Team president and CCDC team captain.
 
-[**Eli’s Personal Portfolio**](https://mishriki.org/) · [LinkedIn](https://www.linkedin.com/in/elimishriki/)
+[Portfolio](https://mishriki.org/) · [Perception case study](https://mishriki.org/projects/perception) · [Neon Ruins demo](https://mishriki.org/demos/neon-ruins.html) · [LinkedIn](https://www.linkedin.com/in/elimishriki/)
